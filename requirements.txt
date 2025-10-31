@@ -1,0 +1,27 @@
+# Core Python libraries
+numpy>=1.25.0
+pandas>=2.1.0
+scipy>=1.12.0
+
+# PyTorch (CPU + GPU compatible)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Jupyter / Notebook environment
+jupyterlab>=4.2.0
+notebook>=7.0.0
+
+# Plotting & visualization
+matplotlib>=3.8.0
+seaborn>=0.12.2
+
+# Optional utilities
+tqdm>=4.66.0  # progress bars
+scikit-learn>=1.3.0  # metrics, train/test split, preprocessing
+
+# For YAML / configuration if used
+pyyaml>=6.0
+
+# Reproducibility / random seeds
+# (optional but good for deterministic runs)
+torchtyping>=0.2.0  # optional type checks for tensors
